@@ -1,0 +1,131 @@
+# Résumé k6 2.4.0, machine de test 2 vCPU, k6 et quiche-app sur la même machine, 18 décembre 2026.
+# Ordre de grandeur seulement : tes chiffres seront différents.
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=215.06ms
+
+      {etape:commande}
+      ✓ 'p(95)<1000' p(95)=221.32ms
+
+      {palier:0100}
+      ✓ 'p(95)<500' p(95)=1.39ms
+
+      {palier:0200}
+      ✓ 'p(95)<500' p(95)=1.51ms
+
+      {palier:0300}
+      ✓ 'p(95)<500' p(95)=2.07ms
+
+      {palier:0400}
+      ✓ 'p(95)<500' p(95)=4.17ms
+
+      {palier:0500}
+      ✓ 'p(95)<500' p(95)=9.17ms
+
+      {palier:0600}
+      ✓ 'p(95)<500' p(95)=219.31ms
+
+      {palier:0700}
+      ✓ 'p(95)<500' p(95)=493.72ms
+
+      {palier:0800}
+      ✓ 'p(95)<500' p(95)=460.92ms
+
+      {palier:0900}
+      ✓ 'p(95)<500' p(95)=437.06ms
+
+      {palier:1000}
+      ✓ 'p(95)<500' p(95)=425.19ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.68%
+
+      {palier:0100}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {palier:0200}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {palier:0300}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {palier:0400}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {palier:0500}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {palier:0600}
+      ✓ 'rate<0.01' rate=0.56%
+
+      {palier:0700}
+      ✗ 'rate<0.01' rate=1.50%
+
+      {palier:0800}
+      ✗ 'rate<0.01' rate=1.23%
+
+      {palier:0900}
+      ✗ 'rate<0.01' rate=1.30%
+
+      {palier:1000}
+      ✓ 'rate<0.01' rate=0.55%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 582256 924.200732/s
+    checks_succeeded...: 99.31% 578271 out of 582256
+    checks_failed......: 0.68%  3985 out of 582256
+
+    ✗ accueil en 200
+      ↳  99% — ✓ 263520 / ✗ 1497
+    ✗ catalogue en 200
+      ↳  99% — ✓ 262812 / ✗ 2084
+    ✗ commande enregistrée
+      ↳  99% — ✓ 51939 / ✗ 404
+
+    HTTP
+    http_req_duration..............: avg=459.73ms min=0s       med=4.21ms   max=59s      p(90)=12.81ms  p(95)=215.06ms
+      { etape:commande }...........: avg=512.28ms min=0s       med=6.3ms    max=58.99s   p(90)=18.37ms  p(95)=221.32ms
+      { expected_response:true }...: avg=132.7ms  min=199.3µs  med=4.18ms   max=58.96s   p(90)=12.31ms  p(95)=213.08ms
+      { palier:0100 }..............: avg=700.46µs min=293.92µs med=579.49µs max=21.67ms  p(90)=1.1ms    p(95)=1.39ms  
+      { palier:0200 }..............: avg=756.05µs min=279.35µs med=624.07µs max=18.92ms  p(90)=1.17ms   p(95)=1.51ms  
+      { palier:0300 }..............: avg=832.94µs min=291.32µs med=603.85µs max=20.22ms  p(90)=1.44ms   p(95)=2.07ms  
+      { palier:0400 }..............: avg=1.38ms   min=266.85µs med=663.83µs max=227.04ms p(90)=2.52ms   p(95)=4.17ms  
+      { palier:0500 }..............: avg=3.1ms    min=250.31µs med=1.48ms   max=835.08ms p(90)=7.1ms    p(95)=9.17ms  
+      { palier:0600 }..............: avg=442.65ms min=0s       med=5.59ms   max=58.99s   p(90)=16.16ms  p(95)=219.31ms
+      { palier:0700 }..............: avg=897.72ms min=0s       med=6.5ms    max=59s      p(90)=211.84ms p(95)=493.72ms
+      { palier:0800 }..............: avg=816.71ms min=0s       med=6.08ms   max=58.99s   p(90)=210.12ms p(95)=460.92ms
+      { palier:0900 }..............: avg=824.56ms min=0s       med=5.64ms   max=59s      p(90)=39.12ms  p(95)=437.06ms
+      { palier:1000 }..............: avg=479.58ms min=0s       med=5.58ms   max=58.99s   p(90)=25.25ms  p(95)=425.19ms
+    http_req_failed................: 0.68%  3985 out of 582256
+      { palier:0100 }..............: 0.00%  0 out of 12661
+      { palier:0200 }..............: 0.00%  0 out of 25758
+      { palier:0300 }..............: 0.00%  0 out of 38951
+      { palier:0400 }..............: 0.00%  0 out of 52249
+      { palier:0500 }..............: 0.00%  0 out of 65412
+      { palier:0600 }..............: 0.56%  427 out of 75334
+      { palier:0700 }..............: 1.50%  1095 out of 72722
+      { palier:0800 }..............: 1.23%  949 out of 76879
+      { palier:0900 }..............: 1.30%  1062 out of 81444
+      { palier:1000 }..............: 0.55%  452 out of 80846
+    http_reqs......................: 582256 924.200732/s
+
+    EXECUTION
+    dropped_iterations.............: 62409  99.060282/s
+    iteration_duration.............: avg=1.48s    min=831.45µs med=10.91ms  max=2m0s     p(90)=2.04s    p(95)=3.98s   
+    iterations.....................: 264879 420.435969/s
+    vus............................: 236    min=0              max=1500
+    vus_max........................: 1500   min=100            max=1500
+
+    NETWORK
+    data_received..................: 416 MB 661 kB/s
+    data_sent......................: 49 MB  78 kB/s
+
+
+
+
+running (10m30.0s), 0000/1500 VUs, 264879 complete and 236 interrupted iterations
+clients ✓ [ 100% ] 0236/1500 VUs  10m0s  1000.00 iters/s

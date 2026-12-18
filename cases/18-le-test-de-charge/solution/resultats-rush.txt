@@ -1,0 +1,48 @@
+# Résumé k6 2.4.0, machine de test 2 vCPU, k6 et quiche-app sur la même machine, 18 décembre 2026.
+# Ordre de grandeur seulement : tes chiffres seront différents.
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=2.25ms
+
+      {etape:commande}
+      ✓ 'p(95)<1000' p(95)=3.29ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6878    17.545608/s
+    checks_succeeded...: 100.00% 6878 out of 6878
+    checks_failed......: 0.00%   0 out of 6878
+
+    ✓ accueil en 200
+    ✓ catalogue en 200
+    ✓ commande enregistrée
+
+    HTTP
+    http_req_duration..............: avg=1.24ms min=372.23µs med=1.1ms  max=9.68ms p(90)=1.85ms p(95)=2.25ms
+      { etape:commande }...........: avg=2.21ms min=1.02ms   med=2.06ms max=9.68ms p(90)=2.83ms p(95)=3.29ms
+      { expected_response:true }...: avg=1.24ms min=372.23µs med=1.1ms  max=9.68ms p(90)=1.85ms p(95)=2.25ms
+    http_req_failed................: 0.00%  0 out of 6878
+    http_reqs......................: 6878   17.545608/s
+
+    EXECUTION
+    dropped_iterations.............: 8      0.020408/s
+    iteration_duration.............: avg=5.45s  min=3.07s    med=5.46s  max=7.95s  p(90)=6.83s  p(95)=7.14s 
+    iterations.....................: 3126   7.974349/s
+    vus............................: 1      min=1         max=56
+    vus_max........................: 58     min=50        max=58
+
+    NETWORK
+    data_received..................: 4.9 MB 13 kB/s
+    data_sent......................: 578 kB 1.5 kB/s
+
+
+
+
+running (6m32.0s), 000/058 VUs, 3126 complete and 0 interrupted iterations
+clients ✓ [ 100% ] 000/058 VUs  6m30s  0.39 iters/s
