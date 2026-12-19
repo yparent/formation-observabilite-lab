@@ -1,0 +1,7 @@
+# debut;fin;qui;telephone;remarque
+# Dates et heures de Paris, format AAAA-MM-JJ HH:MM. Une ligne par créneau.
+2026-12-18 18:00;2026-12-21 08:00;Nico;06 00 00 00 01;week-end du rush
+2026-12-21 08:00;2026-12-24 12:00;Nico;06 00 00 00 01;heures ouvrées seulement
+2026-12-24 12:00;2026-12-27 08:00;Prestataire;06 00 00 00 02;Noël, niveau 2 : runbooks de la case 06
+2026-12-27 08:00;2027-01-01 12:00;Nico;06 00 00 00 01;
+2027-01-01 12:00;2027-01-04 08:00;Prestataire;06 00 00 00 02;Nouvel An

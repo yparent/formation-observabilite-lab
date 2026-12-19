@@ -59,7 +59,7 @@ La boutique fictive que tu déploies au fil des cases est dans [quiche-app/](qui
 | 16 | mer. 16 déc. | [L'alerte qui ne réveille pas pour rien](cases/16-l-alerte-qui-ne-reveille-pas/) | Ouverte |
 | 17 | jeu. 17 déc. | [Tous les logs, une seule fenêtre](cases/17-tous-les-logs/) | Ouverte |
 | 18 | ven. 18 déc. | [Trouver le plafond avant les clients](cases/18-le-test-de-charge/) | Ouverte |
-| 19 | sam. 19 déc. | L'astreinte soutenable | 19 déc. à 18h |
+| 19 | sam. 19 déc. | [L'astreinte soutenable](cases/19-l-astreinte-soutenable/) | Ouverte |
 | 20 | dim. 20 déc. | La case votée par la communauté (vote en cours : A Vault/OpenBao, B Caddy, C WireGuard) | 20 déc. à 18h |
 | 21 | lun. 21 déc. | Faut-il Kubernetes ? | 21 déc. à 18h |
 | 22 | mar. 22 déc. | La prod qui se déploie sans toi | 22 déc. à 18h |
